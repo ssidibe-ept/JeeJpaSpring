@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: TestJpa
+  datasource:
+    username: root
+    password: passer123
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: create
+  profiles:
+    active:
+      - prod
+      - mysql
